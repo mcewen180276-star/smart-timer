@@ -1,0 +1,2 @@
+# Interval Timer Pro V1.0
+Upload all project contents, including .github, to a new GitHub repository. Open Actions > Build Android APK > Run workflow. Download the artifact and extract app-debug.apk. Debug signing is runner-generated; future builds may require a persistent signing key to update in place. This project has not been compiled or tested on Android. AI requires a Gemini API key; offline parsing supports simple English interval patterns. No TV casting, Drive backup, microphone input or background service in this version. Keep app in foreground during use.
